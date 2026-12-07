@@ -25,7 +25,7 @@
 
 几件必须知道的事：
 
-- **下载和更新扩展需要电脑上安装了 Git**，因为扩展是直接 `git clone` 下来的。Windows 用户按 [电脑端搭建](./desktup-setup.md) 里的步骤安装 Git；Termux 用户用 `pkg install git`。
+- **下载和更新扩展需要电脑上安装了 Git**，因为扩展是直接 `git clone` 下来的。Windows 用户按 [电脑端搭建](./desktop-setup.md) 里的步骤安装 Git；Termux 用户用 `pkg install git`。
 - 早年的 **Extras（SillyTavern-Extras）** 项目已于 2024 年 4 月停止维护。现在所有功能都不需要它，看到教程或扩展设置里提到 Extras 直接忽略即可。
 - 扩展安装在 `data/default-user/extensions/`（单用户安装）或 `public/scripts/extensions/third-party/`（全局安装）目录，删除文件夹就等于卸载。
 
